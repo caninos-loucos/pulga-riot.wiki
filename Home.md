@@ -1,6 +1,6 @@
 # Flashing the pulga via serial (usb)
 
-Precondition: the Pulga has been previously flashed with the `riotboot_serial` bootloader (see below).
+Precondition: the Pulga has been previously flashed with the `riotboot_serial` bootloader **using a J-Link cable** (see below).
 
 1. Press the button SW2 in the Pulga board and connect the board using a serial adapter or a usb cable
 2. Go to your application's folder and run: `make BOARD=pulga PORT=/dev/ttyUSB0 PROGRAMMER=riotboot_serial flash`
