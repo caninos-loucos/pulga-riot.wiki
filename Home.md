@@ -1,6 +1,6 @@
 # Flashing the pulga via serial (usb)
 
-Tutorial em português (vídeo): [Como flashear a pulga pela serial (RIOT OS)](https://www.youtube.com/watch?v=t8hoxP6q60w).
+Tutorial em português (vídeo): [Como flashear a pulga pela serial (RIOT OS)](https://www.youtube.com/watch?v=t8hoxP6q60w), ou [Como flashear a pulga pela serial, usando a pulga bateria (RIOT OS)](https://youtu.be/obAiXi6saRQ).
 
 Precondition: the Pulga has been previously flashed with the `riotboot_serial` bootloader **using a J-Link cable** (see the `Flashing the pulga bootloader` in the bottom).
 
