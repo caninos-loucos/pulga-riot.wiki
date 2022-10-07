@@ -1,5 +1,7 @@
 # Flashing the pulga via serial (usb)
 
+Tutorial em português (vídeo): [Como flashear a pulga pela serial (RIOT OS)](https://www.youtube.com/watch?v=t8hoxP6q60w).
+
 Precondition: the Pulga has been previously flashed with the `riotboot_serial` bootloader **using a J-Link cable** (see the `Flashing the pulga bootloader` in the bottom).
 
 1. **Hold the button SW1** in the Pulga board and connect the board using a serial adapter or a usb cable
@@ -26,6 +28,8 @@ erasing pages 2 to 23
 ```
 
 # Flashing the pulga bootloader
+
+Tutorial em português (vídeo): [Como gravar o bootloader serial na pulga (RIOT OS)](https://www.youtube.com/watch?v=sGWKlk5s5wc).
 
 Preconditions: 
 - must have a J-Link connector, such as the Segger J-Link EDU Mini V1.0
